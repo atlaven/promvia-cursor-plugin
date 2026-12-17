@@ -1,6 +1,6 @@
 # Promvia
 
-Cursor plugin that connects agents to [Promvia](https://promvia.app) through Promvia's official hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Cursor plugin that connects agents to [Promvia](https://promvia.ai) through Promvia's official hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
 Promvia measures where ChatGPT, Perplexity, Gemini, Google AI Overviews and other AI engines mention and cite your website, and which sources they cite instead. With this plugin an agent reads those results and can act on them from the editor.
 
@@ -48,7 +48,7 @@ A free Promvia plan exists. MCP read tools need a Starter plan or above, write t
 
 ## Docs
 
-- Developer docs: https://promvia.app/developers
+- Developer docs: https://promvia.ai/developers
 - Server URL: https://promvia.app/api/mcp
 - MCP Registry: `app.promvia/promvia`
 
@@ -58,4 +58,4 @@ info@atlaven.com
 
 ## License
 
-The plugin files are MIT licensed. The Promvia name and logo (`assets/logo.png`) are trademarks of Atlaven and are not covered by the MIT license; do not use them to publish another plugin or service. The Promvia service itself is governed by its terms at https://promvia.app/terms.
+The plugin files are MIT licensed. The Promvia name and logo (`assets/logo.png`) are trademarks of Atlaven and are not covered by the MIT license; do not use them to publish another plugin or service. The Promvia service itself is governed by its terms at https://promvia.ai/terms.
