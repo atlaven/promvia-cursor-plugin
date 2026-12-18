@@ -1,6 +1,6 @@
-# Promvia
+# Promvia AI
 
-Cursor plugin that connects agents to [Promvia](https://promvia.ai) through Promvia's official hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Cursor plugin that connects agents to [Promvia AI](https://promvia.ai) through Promvia's official hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
 Promvia measures where ChatGPT, Perplexity, Gemini, Google AI Overviews and other AI engines mention and cite your website, and which sources they cite instead. With this plugin an agent reads those results and can act on them from the editor.
 
